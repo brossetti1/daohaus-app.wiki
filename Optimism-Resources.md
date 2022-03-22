@@ -3,7 +3,7 @@
 * [ecosystem section](https://www.optimism.io/apps/all)
 * [block explorer - etherscan](https://optimistic.etherscan.io/)
 
-# Should read
+# To Read
 [differences between optimism and mainnet](https://community.optimism.io/docs/developers/build/differences/)
 
 # Development
