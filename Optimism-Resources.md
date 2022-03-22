@@ -16,6 +16,7 @@
 
 # Reference
 * [Scaffold Eth Optimism Reference](https://docs.scaffoldeth.io/scaffold-eth/examples-branches/layer-2-and-scaling/optimism-starter-pack)
+* [Optimisms example hardhat repo](https://github.com/ethereum-optimism/optimism-tutorial/tree/main/hardhat)
 
 # Stats
 * [Optimisms Graphana](https://public-grafana.optimism.io/d/9hkhMxn7z/public-dashboard?orgId=1&refresh=5m)
