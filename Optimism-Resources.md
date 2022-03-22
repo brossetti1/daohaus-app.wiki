@@ -3,7 +3,10 @@
 * [ecosystem section](https://www.optimism.io/apps/all)
 * [block explorer - etherscan](https://optimistic.etherscan.io/)
 
-Development
+# Should read
+[differences between optimism and mainnet](https://community.optimism.io/docs/developers/build/differences/)
+
+# Development
 * [optimism contract addresses](https://github.com/ethereum-optimism/optimism/tree/develop/packages/contracts/deployments/mainnet#layer-2-contracts)
 * [rpc configurations](https://community.optimism.io/docs/useful-tools/networks/)
 * [network addresses](https://community.optimism.io/docs/guides/wallet-dev/#connecting-to-optimism)
@@ -11,9 +14,9 @@ Development
 * [dealing with fees - stuff to keep in mind](https://community.optimism.io/docs/developers/build/transaction-fees/#stuff-to-keep-in-mind)
 * [Optimism L2 beat](https://l2beat.com/projects/optimism/)
 
-Reference
+# Reference
 * [Scaffold Eth Optimism Reference](https://docs.scaffoldeth.io/scaffold-eth/examples-branches/layer-2-and-scaling/optimism-starter-pack)
 
-Stats
+# Stats
 * [Optimisms Graphana](https://public-grafana.optimism.io/d/9hkhMxn7z/public-dashboard?orgId=1&refresh=5m)
 * [Dune Dashboards Optimism](https://dune.xyz/optimismpbc)
