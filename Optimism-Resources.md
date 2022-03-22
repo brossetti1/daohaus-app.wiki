@@ -4,7 +4,7 @@
 * [block explorer - etherscan](https://optimistic.etherscan.io/)
 
 # To Read
-[differences between optimism and mainnet](https://community.optimism.io/docs/developers/build/differences/)
+* [differences between optimism and mainnet](https://community.optimism.io/docs/developers/build/differences/)
 
 # Development
 * [optimism contract addresses](https://github.com/ethereum-optimism/optimism/tree/develop/packages/contracts/deployments/mainnet#layer-2-contracts)
@@ -13,6 +13,7 @@
 * [hardhat configuration](https://community.optimism.io/docs/developers/build/using-tools/#hardhat)
 * [dealing with fees - stuff to keep in mind](https://community.optimism.io/docs/developers/build/transaction-fees/#stuff-to-keep-in-mind)
 * [Optimism L2 beat](https://l2beat.com/projects/optimism/)
+* [Optimism Alchemy API](https://docs.alchemy.com/alchemy/apis/optimism-api)
 
 # Reference
 * [Scaffold Eth Optimism Reference](https://docs.scaffoldeth.io/scaffold-eth/examples-branches/layer-2-and-scaling/optimism-starter-pack)
