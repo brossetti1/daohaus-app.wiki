@@ -6,3 +6,7 @@
 * [network addresses](https://community.optimism.io/docs/guides/wallet-dev/#connecting-to-optimism)
 * [hardhat configuration](https://community.optimism.io/docs/developers/build/using-tools/#hardhat)
 * [dealing with fees - stuff to keep in mind](https://community.optimism.io/docs/developers/build/transaction-fees/#stuff-to-keep-in-mind)
+
+Stats
+* [Optimisms Graphana](https://public-grafana.optimism.io/d/9hkhMxn7z/public-dashboard?orgId=1&refresh=5m)
+* [Dune Dashboards Optimism](https://dune.xyz/optimismpbc)
