@@ -14,6 +14,7 @@
 * [dealing with fees - stuff to keep in mind](https://community.optimism.io/docs/developers/build/transaction-fees/#stuff-to-keep-in-mind)
 * [Optimism L2 beat](https://l2beat.com/projects/optimism/)
 * [Optimism Infura API](https://docs.infura.io/infura/networks/optimism/getting-started)
+* [Optimism JSON RPC docs](https://community.optimism.io/docs/developers/build/json-rpc/)
 
 # Reference
 * [Scaffold Eth Optimism Reference](https://docs.scaffoldeth.io/scaffold-eth/examples-branches/layer-2-and-scaling/optimism-starter-pack)
