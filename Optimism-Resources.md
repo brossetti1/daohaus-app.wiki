@@ -2,6 +2,7 @@
 * [github org](https://github.com/ethereum-optimism)
 * [ecosystem section](https://www.optimism.io/apps/all)
 * [block explorer - etherscan](https://optimistic.etherscan.io/)
+* [Optimism L2 beat](https://l2beat.com/projects/optimism/)
 
 # To Read
 * [differences between optimism and mainnet](https://community.optimism.io/docs/developers/build/differences/)
@@ -12,9 +13,9 @@
 * [network addresses](https://community.optimism.io/docs/guides/wallet-dev/#connecting-to-optimism)
 * [hardhat configuration](https://community.optimism.io/docs/developers/build/using-tools/#hardhat)
 * [dealing with fees - stuff to keep in mind](https://community.optimism.io/docs/developers/build/transaction-fees/#stuff-to-keep-in-mind)
-* [Optimism L2 beat](https://l2beat.com/projects/optimism/)
 * [Optimism Infura API](https://docs.infura.io/infura/networks/optimism/getting-started)
 * [Optimism JSON RPC docs](https://community.optimism.io/docs/developers/build/json-rpc/)
+* [Optimism Contract API](https://github.com/ethereum-optimism/optimism/tree/develop/packages/contracts/docs)
 
 # Reference
 * [Scaffold Eth Optimism Reference](https://docs.scaffoldeth.io/scaffold-eth/examples-branches/layer-2-and-scaling/optimism-starter-pack)
