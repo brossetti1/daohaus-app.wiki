@@ -3,6 +3,7 @@
 * [ecosystem section](https://www.optimism.io/apps/all)
 * [block explorer - etherscan](https://optimistic.etherscan.io/)
 * [Optimism L2 beat](https://l2beat.com/projects/optimism/)
+* [go to document for integrating a new network into daohaus](https://hackmd.io/Wl1dXv07QE-4zVa_ccgLKA)
 
 # To Read
 * [differences between optimism and mainnet](https://community.optimism.io/docs/developers/build/differences/)
